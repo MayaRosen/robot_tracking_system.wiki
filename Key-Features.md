@@ -1,0 +1,51 @@
+# Key Features
+
+In this project, several advanced technologies were integrated to enable the robot to operate in a way that is intelligent, safe, and interactive.  
+Below are the main features of the project.  
+
+---
+
+## UWB Tracking – The Heart of the System  
+
+One of the central components of the project is the use of **UWB (Ultra Wide Band)** tracking, which allows the robot to walk alongside the user in a smart, accurate, and reliable manner.  
+
+UWB is a wireless communication technology primarily used for precise position and distance measurement. It works by transmitting short pulses across a wide frequency band, allowing it to calculate the distance and direction between two devices with centimeter-level accuracy.  
+
+The major advantage of UWB is its ability to function even without direct line-of-sight. In other words, it works even if there is a wall, piece of furniture, or another object between the robot and the user. This makes it particularly suitable for use indoors or in crowded environments.  
+
+In the system we developed, the user wears a small **UWB remote tag** on their body, while the robot is equipped with a matching receiver. Once the robot starts tracking, it begins receiving real-time data from the tag, including:  
+
+- The distance between the user and the robot  
+- The angle and orientation of the user relative to the robot  
+
+Using this information, the robot calculates its optimal position relative to the user and adjusts its movement accordingly. This creates the effect of close and intuitive companionship, similar to how a dog walks beside its owner.  
+
+---
+
+## Object Detection in the Robot’s Environment  
+
+For the purpose of maintaining safety, the robot was also equipped with a **real-time object detection mechanism**, provided by Unitree and activated through the SDK.  
+
+This enables the robot to identify obstacles in its path and stop when approaching one, preventing collisions and allowing safe navigation.  
+
+The system operates using a combination of the front camera and sensors, primarily a **LiDAR sensor** that scans the environment in 360 degrees. The scan produces a 3D map of the robot’s surroundings, allowing it to detect in real time:  
+
+- Objects located in the walking path  
+- Walls, doors, furniture, or other barriers  
+
+---
+
+## Human and Dog Recognition via Camera  
+
+In addition to UWB tracking, we integrated a **visual recognition system** capable of detecting both people and dogs using the robot’s onboard camera.  
+
+For this purpose, we employed the **MobileNetSSD model**, which allows lightweight and effective real-time object detection. The model identifies a wide range of objects, including “person” and “dog,” which were exactly the categories needed for this project.  
+
+
+---
+
+## Emergency Stop  
+
+For safety control, we added an **emergency stop function** to the UWB remote held by the user. By pressing the **M button** on the remote, the robot immediately halts in any situation.  
+
+This feature was implemented to enable a rapid response in the event of danger, malfunction, or any unexpected scenario, and serves as a **critical safety layer** for the user.  
