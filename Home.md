@@ -10,3 +10,5 @@ This wiki provides a detailed overview of the project, including technical detai
 - [Algorithm Design](Algorithm-Design)
 - [Code Overview](Code-Overview)
 - [Future Development Suggestions](Future-Development-Suggestions)
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ddbdd50e-5759-47d1-bb54-7d719a5ab238" />
