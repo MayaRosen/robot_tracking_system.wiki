@@ -29,3 +29,9 @@
 
 8. **Movement with smart randomness**  
    Instead of precise, robotic motion, elements of randomness could be introduced into movement: short stops, small turns, slight speed changes—mimicking the behavior of a real dog. This would make interaction feel more natural and human-like.  
+
+## Conclusion
+
+This project establishes a strong foundation for continued development.
+The modular structure, clear division of responsibilities, and integration of multiple components demonstrate a well-organized approach that can be expanded in many directions.
+With this base in place, future enhancements can be added smoothly, allowing the system to grow in capability while maintaining its stability.
