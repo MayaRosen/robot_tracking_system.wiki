@@ -29,6 +29,7 @@
 
 8. **Movement with smart randomness**  
    Instead of precise, robotic motion, elements of randomness could be introduced into movement: short stops, small turns, slight speed changes—mimicking the behavior of a real dog. This would make interaction feel more natural and human-like.  
+<img width="600" height="480" alt="image" src="https://github.com/user-attachments/assets/3798d9c5-63bd-44cb-ac9e-b0fda48b5000" />
 
 ## Conclusion
 
