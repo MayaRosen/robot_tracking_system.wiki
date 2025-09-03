@@ -19,12 +19,13 @@ In the system we developed, the user wears a small **UWB remote tag** on their b
 - The angle and orientation of the user relative to the robot  
 
 Using this information, the robot calculates its optimal position relative to the user and adjusts its movement accordingly. This creates the effect of close and intuitive companionship, similar to how a dog walks beside its owner.  
+<img width="357" height="445" alt="image" src="https://github.com/user-attachments/assets/6e77f9e0-a244-4b28-8076-91311ba017ff" />
 
 ---
 
-## Object Detection in the Robot’s Environment  
+## Obstacle Avoidance in the Robot’s Environment  
 
-For the purpose of maintaining safety, the robot was also equipped with a **real-time object detection mechanism**, provided by Unitree and activated through the SDK.  
+For the purpose of maintaining safety, the robot was also equipped with a **real-time obstacle avoidance mechanism**, provided by Unitree and activated through the SDK.  
 
 This enables the robot to identify obstacles in its path and stop when approaching one, preventing collisions and allowing safe navigation.  
 
@@ -49,3 +50,5 @@ For this purpose, we employed the **MobileNetSSD model**, which allows lightweig
 For safety control, we added an **emergency stop function** to the UWB remote held by the user. By pressing the **M button** on the remote, the robot immediately halts in any situation.  
 
 This feature was implemented to enable a rapid response in the event of danger, malfunction, or any unexpected scenario, and serves as a **critical safety layer** for the user.  
+<img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/0b356df5-05f6-4292-9c1e-3be7c332113c" />
+
