@@ -34,6 +34,8 @@ The system operates using a combination of the front camera and sensors, primari
 - Objects located in the walking path  
 - Walls, doors, furniture, or other barriers  
 
+<img width="436" height="324" alt="image" src="https://github.com/user-attachments/assets/3c7ff7b5-557c-41d2-bb66-7d8fafe080a9" />
+
 ---
 
 ## Human and Dog Recognition via Camera  
@@ -42,6 +44,7 @@ In addition to UWB tracking, we integrated a **visual recognition system** capab
 
 For this purpose, we employed the **MobileNetSSD model**, which allows lightweight and effective real-time object detection. The model identifies a wide range of objects, including “person” and “dog,” which were exactly the categories needed for this project.  
 
+<img width="436" height="324" alt="image" src="https://github.com/user-attachments/assets/5ea391ef-48c1-45fe-ac39-0ce39fea2f46" />
 
 ---
 
