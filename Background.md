@@ -7,3 +7,5 @@ As part of the project, we used the **Unitree Go2** robot to develop a system th
 To further strengthen the resemblance to a real dog and to make the interaction more socially engaging, we equipped the robot with the capability to recognize **people and dogs** in its surroundings. When such recognition occurs, the robot is able to signal its “desire to play” through specific body movements that mimic the behavior of a friendly dog. This component is intended to encourage a positive emotional response both from the user and from those around them.  
 
 In addition, in order to ensure safe movement, the system also incorporates an **object-detection capability**. This allows the robot to avoid obstacles in real time and to move more securely, particularly in indoor environments such as homes, hallways, or community institutions.  
+
+<img width="650" height="550" alt="image" src="https://github.com/user-attachments/assets/ae1919df-ddf7-4a36-9d35-3809aa24e526" />
