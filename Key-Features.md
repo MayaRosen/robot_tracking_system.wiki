@@ -38,11 +38,11 @@ The system operates using a combination of the front camera and sensors, primari
 
 ---
 
-## Human and Dog Recognition via Camera  
+## Human Recognition via Camera  
 
-In addition to UWB tracking, we integrated a **visual recognition system** capable of detecting both people and dogs using the robot’s onboard camera.  
+In addition to UWB tracking, we integrated a **visual recognition system** capable of detecting people using the robot’s onboard camera.  
 
-For this purpose, we employed the **MobileNetSSD model**, which allows lightweight and effective real-time object detection. The model identifies a wide range of objects, including “person” and “dog,” which were exactly the categories needed for this project.  
+For this purpose, we employed the **MobileNetSSD model**, which allows lightweight and effective real-time object detection. The model identifies a wide range of objects, including “person”, which is exactly the category needed for this project.  
 
 <img width="436" height="324" alt="image" src="https://github.com/user-attachments/assets/5ea391ef-48c1-45fe-ac39-0ce39fea2f46" />
 
