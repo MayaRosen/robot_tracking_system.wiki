@@ -18,7 +18,7 @@ In the end, choosing UWB allowed us to build a system that is **simpler, more re
 
 ## First Attempt
 
-In the initial stage of system development, we attempted to measure the angle and distance between the robot and the remote at a given moment, and then have the robot maintain those values over time. For example, if the robot initially detected that the angle to the remote was 45°, it was required to continuously adjust itself to keep that same angle — even if the current measurement indicated 50°, it would rotate back by 5° to return to 45°.
+In the initial stage of system development, we attempted to measure the angle and distance between the robot and the remote at a given moment, and then have the robot maintain those values over time. For example, if the robot initially detected that the angle to the remote was 45°, it was required to continuously adjust itself to keep that same angle. For example, if the current measurement indicated 50°, it would rotate back by 5° to return to 45°.
 
 This approach was not stable because the measured angle at each power‑up of the robot was not identical. Each time the robot restarted, the **yaw** value began from a different baseline, so absolute angle values were not reliable over time. As a result, commands to hold a fixed angle did not produce the expected outcome, and the robot could not precisely re‑align to the original state.
 
@@ -44,7 +44,7 @@ This approach allows for more precise control of the robot’s behavior, while m
 
 During the control experiments for the robot’s motion, we needed to establish how it should respond to changes in the angle between its current position and the angle measured at the start of the run (the reference point). In real‑time data analysis, we observed that the **difference** between the current angle (**current_yaw**) and the initial angle (**initial_yaw**) represents the **required rotation direction**.
 
-Specifically, when the difference is **positive** — that is, **current_yaw > initial_yaw** — it means the robot has drifted **to the left** relative to the reference point, and it should rotate **to the right** to converge back to the path. Conversely, when the difference is **negative** — **current_yaw < initial_yaw** — the robot has drifted **to the right**, and a **left** correction is required.
+Specifically, when the difference is **positive** - that is, **current_yaw > initial_yaw** - it means the robot has drifted **to the left** relative to the reference point, and it should rotate **to the right** to converge back to the path. Conversely, when the difference is **negative** - **current_yaw < initial_yaw** - the robot has drifted **to the right**, and a **left** correction is required.
 
 This understanding allowed us to simplify the decision‑making mechanism to a single condition: if the angle difference is **greater than zero**, **turn right**; if it is **less than zero**, **turn left**. This approach made the rotation system stable and precise, and it does not depend on absolute yaw values; instead, it relies solely on a relative calculation, which remains consistent across runs of the system.
 
@@ -54,7 +54,7 @@ By combining **orientation**, **yaw**, and **distance**, we calculated the preci
 
 ## Image Capture Intervals
 
-In addition, as part of the robot’s dynamic behavior, we implemented a periodic image‑capture mechanism with a **two‑second interval**. This interval was chosen after testing and evaluating various rates. When the intervals between captures were **shorter**, the robot tended to detect objects (such as a person) **too frequently** and respond **continuously**, which harmed behavioral stability. On the other hand, **longer** intervals led to delayed responses when a new object appeared in the field of view. Therefore, an interval of **two seconds** was found to be **optimal**: it enables a relatively quick response to the appearance of relevant objects while maintaining restraint and a **stable behavior** that is neither aggressive nor overly noisy.
+In addition, as part of the robot’s dynamic behavior, we implemented a periodic image‑capture mechanism with a **two‑second interval**. This interval was chosen after testing and evaluating various rates. When the intervals between captures were **shorter**, the robot tended to detect objects (in our case a person) **too frequently** and respond **continuously**, which harmed behavioral stability. On the other hand, **longer** intervals led to delayed responses when a new object appeared in the field of view. Therefore, an interval of **two seconds** was found to be **optimal**: it enables a relatively quick response to the appearance of relevant objects while maintaining restraint and a **stable behavior** that is neither aggressive nor overly noisy.
 
 This approach combines effective visual monitoring with measured movement, tailoring the robot’s responses to environmental conditions in a gradual and balanced manner.
 
@@ -63,14 +63,14 @@ This approach combines effective visual monitoring with measured movement, tailo
 To choose the most suitable object detection model, we compared different options and considered both accuracy and efficiency.
 We examined several well‑known object‑detection models, including:
 
-- **YOLO (You Only Look Once)** — very fast and accurate, but it requires a powerful GPU or a computer with advanced processing capabilities. Since the model runs on the robot’s onboard computer, we decided not to use this option, which is less suitable for hardware‑constrained robots.
-- **Faster R‑CNN** — very accurate, but extremely heavy and quite slow on small computers, making it unsuitable for real‑time processing on the robot.
+- **YOLO (You Only Look Once)** - very fast and accurate, but it requires a powerful GPU or a computer with advanced processing capabilities. Since the model runs on the robot’s onboard computer, we decided not to use this option, which is less suitable for hardware‑constrained robots.
+- **Faster R‑CNN** - very accurate, but extremely heavy and quite slow on small computers, making it unsuitable for real‑time processing on the robot.
 
 In light of these considerations, **MobileNetSSD** was chosen for the following advantages:
 
-- **Fast and lightweight** — runs smoothly on the robot’s computer, even without a GPU.
-- **Ready to use** — no retraining is required. The model already includes the categories we need (person, dog).
-- **Simple integration** — supported directly in OpenCV, which makes it easy to integrate into the existing code without adding external libraries or writing complex code.
+- **Fast and lightweight** - runs smoothly on the robot’s computer, even without a GPU.
+- **Ready to use** - no retraining is required. The model already includes the categories we need. We started with detecting a person but it can also be expanded in the future to dogs, cats, etc. 
+- **Simple integration** - supported directly in OpenCV, which makes it easy to integrate into the existing code without adding external libraries or writing complex code.
 
 ---
 **Continue Reading:** [Next: Code Overview ➡️](Code-Overview)
