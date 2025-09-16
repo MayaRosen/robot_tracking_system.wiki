@@ -55,3 +55,5 @@ For safety control, we added an **emergency stop function** to the UWB remote he
 This feature was implemented to enable a rapid response in the event of danger, malfunction, or any unexpected scenario, and serves as a **critical safety layer** for the user.  
 <img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/0b356df5-05f6-4292-9c1e-3be7c332113c" />
 
+---
+**Continue Reading:** [Next: System Operation ➡️](System-Operation)
