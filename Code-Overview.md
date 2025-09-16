@@ -7,12 +7,12 @@ This document explains what each file and function in the provided codebase does
 
 # Big-picture flow
 
-- **`main.py`**: entrypoint—creates a `RobotController` and runs it.  
-- **`RobotController`**: boots the Unitree channels, subscribes to UWB state, wires button handling, then hands control to `RobotMotionExecutor` to actually move the robot for a fixed duration. Also cleans up on Ctrl-C or X-button.  
-- **`UwbStateManager`**: keeps the latest UWB remote state (distance, yaw, buttons, etc.) so anyone can read it safely.  
-- **`UwbButtonMonitor`**: listens to UWB messages and triggers a shutdown callback when the X button is pressed.  
-- **`RobotMotionExecutor`**: orchestrates motion + obstacle avoidance and runs a parallel vision thread that snaps photos and triggers a “stretch” when a person is detected. Uses `MovementController` for speed/turn calculations.  
-- **`MovementController`**: pure logic for translating UWB state into linear/rotational speeds and basic “front/back” relation.  
+- **`main.py`**: entrypoint - creates a `RobotController` and runs it.  
+- **`RobotController.py`**: boots the Unitree channels, subscribes to UWB state, wires button handling, then hands control to `RobotMotionExecutor` to actually move the robot for a fixed duration. Also cleans up on Ctrl-C or X-button.  
+- **`UwbStateManager.py`**: keeps the latest UWB remote state (distance, yaw, buttons, etc.) so anyone can read it safely.  
+- **`UwbButtonMonitor.py`**: listens to UWB messages and triggers a shutdown callback when the X button is pressed.  
+- **`RobotMotionExecutor.py`**: orchestrates motion + obstacle avoidance and runs a parallel vision thread that snaps photos and triggers a wave when a person is detected. Uses `MovementController` for speed/turn calculations.  
+- **`MovementController.py`**: pure logic for translating UWB state into linear/rotational speeds and basic “front/back” relation.  
 - **`capture_image.py`**: grabs a single frame from the Go2 camera and saves it.  
 - **`object_detection.py`**: runs MobileNet-SSD on the saved frame and returns a set of detected labels (e.g., "person").
 
@@ -83,7 +83,7 @@ This document explains what each file and function in the provided codebase does
 1. **Start:** `main.py` → `RobotController.run()` sets up UWB subscription and constructs `RobotMotionExecutor`.  
 2. **UWB streaming:** every incoming message updates `UwbStateManager.remote_state`; button monitor checks for X-press.  
 3. **Motion loop:** executor runs for 90s, computing movement.  
-4. **Parallel vision:** detection thread every 2s, triggers stretch on `"person"`.  
+4. **Parallel vision:** detection thread every 2s, triggers wave on `"person"`.  
 5. **Shutdown:** timeout, Ctrl-C, or X-button all trigger `cleanup()`.
 
 ---
@@ -93,7 +93,7 @@ This document explains what each file and function in the provided codebase does
 - **Object-Oriented Design:**  
   - The codebase is organized around **classes** (`RobotController`, `RobotMotionExecutor`, `MovementController`, `UwbStateManager`, `UwbButtonMonitor`), which encapsulate related state and behavior.  
   - **Encapsulation:** each class manages its own internal state (e.g., `UwbStateManager` hides the raw UWB message handling behind `update_state`).  
-  - **Single Responsibility Principle:** each class has a focused purpose—movement logic, state management, button handling, image capture, etc.—making the system modular.  
+  - **Single Responsibility Principle:** each class has a focused purpose movement logic, state management, button handling, image capture, etc. making the system modular.  
   - **Extensibility:** adding new sensors, movement strategies, or detection behaviors is straightforward by extending or composing new classes without rewriting existing ones.
 - **Threading:** detection runs in its own thread with a stop flag.  
 ---
