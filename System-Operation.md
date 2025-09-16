@@ -113,7 +113,7 @@ Before running the code, set the initial position from which the robot will lear
 
 - Stand behind the robot, on its left side.  
 - Maintain a fixed distance and angle, as shown in the reference image.  
-- Your angle and position will serve as the reference point from which the robot begins to follow you — therefore it is important to stand correctly.  
+- Your angle and position will serve as the reference point from which the robot begins to follow you therefore it is important to stand correctly.  
 <img width="500" height="500" alt="illustration_initial_positioning" src="https://github.com/user-attachments/assets/1e4a70c7-ef9b-47ae-912e-2a5eaebeab31" />
 
 
