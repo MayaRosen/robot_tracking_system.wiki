@@ -12,4 +12,4 @@ In addition, in order to ensure safe movement, the system also incorporates an *
 
 ---
 
-**Continue Reading:** [Next: Key Features ➡️](../Key-Features)
+**Continue Reading:** [Next: Key Features ➡️](Key-Features)
