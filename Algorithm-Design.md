@@ -73,3 +73,4 @@ In light of these considerations, **MobileNetSSD** was chosen for the following 
 - **Simple integration** — supported directly in OpenCV, which makes it easy to integrate into the existing code without adding external libraries or writing complex code.
 
 ---
+**Continue Reading:** [Next: Code Overview ➡️](Code-Overview)
