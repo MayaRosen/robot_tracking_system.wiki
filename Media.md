@@ -1,5 +1,5 @@
 # Media – Robot Demonstration
-This section contains demonstration videos showing the robot’s ability to detect objects in its environment, avoid obstacles, walk, and turn. These examples illustrate the effectiveness of the detection algorithms, navigation strategy, and basic locomotion control.
+This section contains demonstration videos showing the robot’s ability to detect objects in its environment, avoid obstacles, walk, and turn. These examples illustrate the effectiveness of the detection algorithms, navigation strategy, and basic motion control.
 
 ## Person Detection:
 This video showcases a robot detecting a human and waving towards it.
