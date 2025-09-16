@@ -36,3 +36,5 @@
 This project establishes a strong foundation for continued development.
 The modular structure, clear division of responsibilities, and integration of multiple components demonstrate a well-organized approach that can be expanded in many directions.
 With this base in place, future enhancements can be added smoothly, allowing the system to grow in capability while maintaining its stability.
+---
+**Continue Reading:** [Next: Media ➡️](Media)
