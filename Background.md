@@ -4,7 +4,7 @@ This project was created with the aim of providing social support for elderly po
 
 As part of the project, we used the **Unitree Go2** robot to develop a system that enables it to move in synchronization with the user in a manner that is smooth, stable, and safe. The central technology chosen to implement this ability is **UWB (Ultra Wide Band)**.  
 
-To further strengthen the resemblance to a real dog and to make the interaction more socially engaging, we equipped the robot with the capability to recognize **people and dogs** in its surroundings. When such recognition occurs, the robot is able to signal its “desire to play” through specific body movements that mimic the behavior of a friendly dog. This component is intended to encourage a positive emotional response both from the user and from those around them.  
+To further strengthen the resemblance to a real dog and to make the interaction more socially engaging, we equipped the robot with the capability to recognize **people** in its surroundings. When such recognition occurs, the robot is able to signal its “desire to play” through waving to the person detected. This component is intended to encourage a positive emotional response both from the user and from those around them.  
 
 In addition, in order to ensure safe movement, the system also incorporates an **object-detection capability**. This allows the robot to avoid obstacles in real time and to move more securely, particularly in indoor environments such as homes, hallways, or community institutions.  
 
