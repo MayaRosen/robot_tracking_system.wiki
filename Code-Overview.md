@@ -96,4 +96,5 @@ This document explains what each file and function in the provided codebase does
   - **Single Responsibility Principle:** each class has a focused purpose—movement logic, state management, button handling, image capture, etc.—making the system modular.  
   - **Extensibility:** adding new sensors, movement strategies, or detection behaviors is straightforward by extending or composing new classes without rewriting existing ones.
 - **Threading:** detection runs in its own thread with a stop flag.  
-
+---
+**Continue Reading:** [Next: Future Development Suggestions ➡️](Future-Development-Suggestions)
