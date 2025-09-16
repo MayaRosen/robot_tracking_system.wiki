@@ -9,3 +9,7 @@ To further strengthen the resemblance to a real dog and to make the interaction 
 In addition, in order to ensure safe movement, the system also incorporates an **object-detection capability**. This allows the robot to avoid obstacles in real time and to move more securely, particularly in indoor environments such as homes, hallways, or community institutions.  
 
 <img width="650" height="550" alt="image" src="https://github.com/user-attachments/assets/ae1919df-ddf7-4a36-9d35-3809aa24e526" />
+
+---
+
+**Continue Reading:** [Next: Key Features ➡️](../Key-Features)
