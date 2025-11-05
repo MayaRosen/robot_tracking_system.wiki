@@ -1,5 +1,7 @@
 # Algorithm Design
 In this section, we explain the considerations behind our design choices and why we selected certain technologies and methods over others.
+ 
+Our system combines **orientation**, **yaw**, and **distance** to continuously determine both the **direction** and the **angle** the robot should move to maintain alignment with the person holding the remote.  
 
 ---
 
@@ -27,6 +29,7 @@ Therefore, we switched to a **relative** calculation. At the start of the run, t
 This method copes much better with changes in yaw values between different starts of the robot and enables more accurate maintenance of direction and distance relative to the remote.
 
 ---
+
 
 ## Determining the Direction of Motion
 
