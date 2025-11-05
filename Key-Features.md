@@ -20,7 +20,7 @@ In the system we developed, the user wears a small **UWB remote tag** on their b
 
 Using this information, the robot calculates its optimal position relative to the user and adjusts its movement accordingly. This creates the effect of close and intuitive companionship, similar to how a dog walks beside its owner.  
 <img width="357" height="445" alt="image" src="https://github.com/user-attachments/assets/6e77f9e0-a244-4b28-8076-91311ba017ff" />
-<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/99285cdd-8e43-497b-8391-46655fa410df" />
+<img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/99285cdd-8e43-497b-8391-46655fa410df" />
 
 
 ---
