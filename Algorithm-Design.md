@@ -59,6 +59,11 @@ This understanding allowed us to simplify the decision‑making mechanism to a s
 
 By combining **orientation**, **yaw**, and **distance**, we calculated the precise angle and distance toward which the robot should move at any given moment.
 
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/ae85094d-e645-45c5-96cf-32ad8c5120b7" />
+<img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/d14fab92-ac81-43a8-bfef-015473bdd775" />
+
+
+
 ---
 
 ## Image Capture Intervals
