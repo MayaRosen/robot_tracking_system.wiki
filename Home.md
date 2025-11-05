@@ -11,7 +11,7 @@ In this project, we developed a fully functional robot tracking system that enab
 This wiki provides a detailed overview of the project, including technical details, design decisions, and future development suggestions.  
 
 ## Table of Contents
-1. [Project Overview](Project Overview)
+1. [Project Overview](Project-Overview)
 2. [Key Features](Key-Features)
 3. [System Operation](System-Operation)
 4. [Algorithm Design](Algorithm-Design)
