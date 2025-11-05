@@ -30,13 +30,22 @@ This method copes much better with changes in yaw values between different start
 
 ## Determining the Direction of Motion
 
-To determine whether the robot should move forward or backward, we conducted a series of experiments with the remote system and identified that the **orientation** parameter serves as a reliable indicator of the remote’s relative position with respect to the robot. During testing we found that when **orientation** is **greater than 2**, the remote is located **behind** the robot, whereas when **orientation** is **less than or equal to 2**, the remote is **in front** of it.
+To determine whether the robot should move forward or backward, we first defined the desired behavior goal: the robot should maintain a **constant distance of approximately 0.5 meters** from the person holding the remote. To achieve this, we conducted a series of experiments with the remote system and identified that the **orientation** parameter serves as a reliable indicator of the remote’s relative position with respect to the robot. During testing we found that when **orientation** is **greater than 2**, the remote is located **behind** the robot, whereas when **orientation** is **less than or equal to 2**, the remote is **in front** of it.
 
 Based on this finding, we defined the robot’s behavior as follows: when **orientation ≤ 2** (i.e., the remote is in front), the robot is encouraged to move forward consistently, in order to maintain its position ahead of the person holding the remote. Conversely, when **orientation > 2** (i.e., the remote is behind), the behavior becomes conditional on the distance between the robot and the remote. In that case, if the robot is at the desired distance of approximately **0.5 meters**, no movement is needed. If the distance is **greater** than required, the robot **steps backward** to get closer. If the distance is **smaller** than required, the robot **moves forward** to increase the gap.
 
 We found that using **orientation** is preferable to directly using the **yaw** parameter, because orientation is a **relative measure** of the robot’s direction of motion and does not depend on absolute reference values that change with every system restart.
 
 This approach allows for more precise control of the robot’s behavior, while maintaining position and dynamically adapting to the remote’s location and heading in real time.
+
+
+| **Condition** | **Interpretation** | **Robot Action** | **Goal / Behavior** |
+|----------------|--------------------|------------------|----------------------|
+| `orientation ≤ 2` | Remote is **in front** of the robot | ➡️ **Move forward** | Maintain position ahead of the person holding the remote |
+| `orientation > 2` and `distance ≈ 0.5 m` | Remote is **behind**, at desired distance | ✅ **Stay still** | Maintain 0.5 m gap |
+| `orientation > 2` and `distance > 0.5 m` | Remote is **behind** and **too far** | ⬅️ **Step backward** | Reduce distance to 0.5 m |
+| `orientation > 2` and `distance < 0.5 m` | Remote is **behind** and **too close** | ➡️ **Move forward** | Increase distance to 0.5 m |
+
 
 ---
 
