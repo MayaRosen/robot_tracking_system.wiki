@@ -13,6 +13,8 @@ This wiki provides a detailed overview of the project, including technical detai
 [<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ddbdd50e-5759-47d1-bb54-7d719a5ab238" />
 ](https://github.com/user-attachments/assets/5151f04e-5513-403f-add0-4df26eb53b0d)
 
+https://github.com/user-attachments/assets/609b4351-6aa6-47a9-b277-e47dc51b6e61
+
 ## Table of Contents
 1. [Project Overview](Project-Overview)
 2. [Key Features](Key-Features)
