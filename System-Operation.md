@@ -116,7 +116,7 @@ You can confirm that your computer is successfully communicating with the robot 
 
 ---
 
-#### ✅ 1. Ping the Robot  
+#### ✅ Ping the Robot  
 Open your terminal (Command Prompt on Windows or Terminal on macOS/Linux) and run:  
 ```bash
 ping 10.42.0.1
@@ -126,23 +126,20 @@ ping 10.42.0.1
 
 ## Transferring the Code to the Robot  
 
-# 📁 Transferring the Project’s Code to the Robot
-
 After connecting to the robot, the next step is to transfer your project code from **GitHub** to the **robot’s onboard computer**.  
 Because the robot does **not have an internet connection**, you’ll need to manually copy and paste the files through VS Code.  
 
 ---
 
-## 🧩 Step 1: Download the Project from GitHub to Your Computer
+#### 🧩 Step 1: Download the Project from GitHub to Your Computer
 1. On your computer, go to the project’s GitHub page:  
    [https://github.com/MayaRosen/robot_tracking_system](https://github.com/MayaRosen/robot_tracking_system)  
 2. Click the green **Code** button → select **Download ZIP**.  
 3. Extract the ZIP file to a convenient location on your computer (for example, `Documents/robot_tracking_system`).  
 4. You now have the complete project locally.
 
----
 
-## 🧭 Step 2: Create a Directory on the Robot
+#### 🧭 Step 2: Create a Directory on the Robot
 Since the robot doesn’t have internet access, you’ll first create a folder where the project will be stored.  
 1. Open your **VS Code Remote SSH connection** or a terminal connected to the robot.  
 2. Navigate to the desired location (for example, the home directory):  
@@ -158,9 +155,7 @@ Since the robot doesn’t have internet access, you’ll first create a folder w
    cd robot_tracking_system
    ```
 
----
-
-## 💻 Step 3: Manually Copy the Files Using VS Code
+#### 💻 Step 3: Manually Copy the Files Using VS Code
 Because you can’t clone or download files directly on the robot, you’ll manually copy them from your computer:  
 1. Open **two VS Code windows or tabs**:  
    - One with your **local project folder** (on your computer).  
@@ -170,9 +165,8 @@ Because you can’t clone or download files directly on the robot, you’ll manu
 4. Copy all the content from the local file and **paste it into the new file** on the robot.  
 5. Save the file.  
 
----
 
-## ✅ Done!
+#### ✅ Done!
 Your project code is now successfully transferred to the robot’s onboard computer — even without an internet connection.  
 You’re ready to continue to the next step and run the code directly on the robot.
  
@@ -185,8 +179,9 @@ Before running the code, set the initial position from which the robot will lear
 
 - Stand behind the robot, on its left side.  
 - Maintain a fixed distance and angle, as shown in the reference image.  
-- Your angle and position will serve as the reference point from which the robot begins to follow you therefore it is important to stand correctly.  
-<img width="500" height="500" alt="illustration_initial_positioning" src="https://github.com/user-attachments/assets/1e4a70c7-ef9b-47ae-912e-2a5eaebeab31" />
+- Your angle and position will serve as the reference point from which the robot begins to maintain its distance and alignment with you, so it’s important to stand correctly.
+<img width="316" height="164" alt="image" src="https://github.com/user-attachments/assets/18ca3cd3-cbe4-45c6-9043-04b06992b635" />
+
 
 
 
