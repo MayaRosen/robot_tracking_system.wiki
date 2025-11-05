@@ -10,6 +10,9 @@ In this project, we developed a fully functional robot tracking system that enab
 
 This wiki provides a detailed overview of the project, including technical details, design decisions, and future development suggestions.  
 
+[<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ddbdd50e-5759-47d1-bb54-7d719a5ab238" />
+](https://github.com/user-attachments/assets/5151f04e-5513-403f-add0-4df26eb53b0d)
+
 ## Table of Contents
 1. [Project Overview](Project-Overview)
 2. [Key Features](Key-Features)
@@ -18,6 +21,3 @@ This wiki provides a detailed overview of the project, including technical detai
 5. [Code Overview](Code-Overview)
 6. [Future Development Suggestions](Future-Development-Suggestions)
 7. [Media](Media)
-
-[<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ddbdd50e-5759-47d1-bb54-7d719a5ab238" />
-](https://github.com/user-attachments/assets/5151f04e-5513-403f-add0-4df26eb53b0d)
