@@ -60,7 +60,7 @@ This feature was implemented to enable a rapid response in the event of danger, 
 
 
 
-For implementation details, see the [FollowController class](../blob/main/follow_movement/uwb_button_monitor.py#L45-L130).
+For implementation details, see the [UwbButtonMonitor class](../blob/main/follow_movement/uwb_button_monitor.py#L45-L130).
 
 
 
