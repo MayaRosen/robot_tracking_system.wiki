@@ -20,6 +20,8 @@ In the system we developed, the user wears a small **UWB remote tag** on their b
 
 Using this information, the robot calculates its optimal position relative to the user and adjusts its movement accordingly. This creates the effect of close and intuitive companionship, similar to how a dog walks beside its owner.  
 <img width="357" height="445" alt="image" src="https://github.com/user-attachments/assets/6e77f9e0-a244-4b28-8076-91311ba017ff" />
+<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/99285cdd-8e43-497b-8391-46655fa410df" />
+
 
 ---
 
@@ -50,10 +52,18 @@ For this purpose, we employed the **MobileNetSSD model**, which allows lightweig
 
 ## Emergency Stop  
 
-For safety control, we added an **emergency stop function** to the UWB remote held by the user. By pressing the **M button** on the remote, the robot immediately halts in any situation.  
+For safety control, we added an **emergency stop function** to the UWB remote held by the user. By pressing the **M button** on the remote, the robot **immediately** halts in any situation.  
 
 This feature was implemented to enable a rapid response in the event of danger, malfunction, or any unexpected scenario, and serves as a **critical safety layer** for the user.  
 <img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/0b356df5-05f6-4292-9c1e-3be7c332113c" />
+<img src="https://github.com/user-attachments/assets/394e199e-dd5b-46e6-8ef3-30b6cc57f7da" width="250" height="300">
+
+
+
+For implementation details, see the [FollowController class](../blob/main/follow_movement/uwb_button_monitor.py#L45-L130).
+
+
+
 
 ---
 **Continue Reading:** [Next: System Operation ➡️](System-Operation)
